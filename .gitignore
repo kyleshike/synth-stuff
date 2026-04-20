@@ -1,0 +1,9 @@
+*.pdf
+manuals/*
+practice/*
+!practice/README.md
+!practice/log.md
+!practice/rotation.md
+!practice/ladder-template.md
+STACK.md
+.DS_Store
